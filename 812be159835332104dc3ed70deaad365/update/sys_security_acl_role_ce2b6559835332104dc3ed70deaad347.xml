@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 11:25:47</sys_created_on>
+        <sys_id>ce2b6559835332104dc3ed70deaad347</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1916024_training_request.x_1916024_training.agent</sys_name>
+        <sys_package display_value="Training" source="x_1916024_training">812be159835332104dc3ed70deaad365</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training">812be159835332104dc3ed70deaad365</sys_scope>
+        <sys_security_acl display_value="x_1916024_training_request">c62b6559835332104dc3ed70deaad330</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_ce2b6559835332104dc3ed70deaad347</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 11:25:47</sys_updated_on>
+        <sys_user_role display_value="x_1916024_training.agent" name="x_1916024_training.agent">4a2b6559835332104dc3ed70deaad305</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

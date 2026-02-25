@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1916024_training.agent" name="x_1916024_training.agent">4a2b6559835332104dc3ed70deaad305</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 11:25:47</sys_created_on>
+        <sys_id>4e2b6559835332104dc3ed70deaad30a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>4a2b6559835332104dc3ed70deaad305</sys_name>
+        <sys_package display_value="Training" source="x_1916024_training">812be159835332104dc3ed70deaad365</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training">812be159835332104dc3ed70deaad365</sys_scope>
+        <sys_update_name>sys_embedded_help_role_4e2b6559835332104dc3ed70deaad30a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 11:25:47</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
