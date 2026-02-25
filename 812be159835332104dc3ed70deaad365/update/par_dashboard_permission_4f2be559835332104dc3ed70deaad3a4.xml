@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="Training Requests">d22ba559835332104dc3ed70deaad31e</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_1916024_training.agent" name="x_1916024_training.agent">4a2b6559835332104dc3ed70deaad305</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 11:25:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4f2be559835332104dc3ed70deaad3a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>d22ba559835332104dc3ed70deaad31e</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training" source="x_1916024_training">812be159835332104dc3ed70deaad365</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training">812be159835332104dc3ed70deaad365</sys_scope>
+        <sys_update_name>par_dashboard_permission_4f2be559835332104dc3ed70deaad3a4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 11:25:52</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>
