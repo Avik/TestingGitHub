@@ -4,13 +4,13 @@
             <element>com_glideapp_questionset_default_question_editor.xml</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>414b2d59835332104dc3ed70deaad38a</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>d61e2d11839332104dc3ed70deaad3fa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter display_value="Creator Studio Task Variable Editor">cc6086bfb703211059b8b5208e11a921</sys_ui_formatter>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type>formatter</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>.begin_split</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>8d4b2d59835332104dc3ed70deaad38e</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>1e1e2d11839332104dc3ed70deaad3fb</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>number</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>0d4b2d59835332104dc3ed70deaad38a</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>d61e2d11839332104dc3ed70deaad3fc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>assignment_group</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>494b2d59835332104dc3ed70deaad38f</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>921e2d11839332104dc3ed70deaad3fd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>assigned_to</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>c54b2d59835332104dc3ed70deaad38b</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>5e1e2d11839332104dc3ed70deaad3fd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,125 +74,153 @@
             <element>state</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>054b2d59835332104dc3ed70deaad390</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>1a1e2d11839332104dc3ed70deaad3fe</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_end</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>d21e2d11839332104dc3ed70deaad3ff</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>priority</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>814b2d59835332104dc3ed70deaad38c</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>9e1e2d11839332104dc3ed70deaad3ff</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>7</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>cd4b2d59835332104dc3ed70deaad390</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>5a1e6d11839332104dc3ed70deaad300</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>opened_at</element>
-            <position>8</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>4d4b2d59835332104dc3ed70deaad38c</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>161e6d11839332104dc3ed70deaad301</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>opened_by</element>
-            <position>9</position>
+            <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>894b2d59835332104dc3ed70deaad391</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>de1e6d11839332104dc3ed70deaad301</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>approval</element>
-            <position>10</position>
+            <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>094b2d59835332104dc3ed70deaad38d</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>9a1e6d11839332104dc3ed70deaad302</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_start</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>561e6d11839332104dc3ed70deaad303</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>11</position>
+            <position>13</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>454b2d59835332104dc3ed70deaad392</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>121e6d11839332104dc3ed70deaad304</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>short_description</element>
-            <position>12</position>
+            <position>14</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>c14b2d59835332104dc3ed70deaad38e</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>da1e6d11839332104dc3ed70deaad304</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>description</element>
-            <position>13</position>
+            <position>15</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-02-25 11:26:16</sys_created_on>
-            <sys_id>814b2d59835332104dc3ed70deaad388</sys_id>
+            <sys_created_on>2026-02-25 11:38:38</sys_created_on>
+            <sys_id>961e6d11839332104dc3ed70deaad305</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1916024_training_request" sys_domain="global" view="Default view">c54b2d59835332104dc3ed70deaad378</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-02-25 11:26:16</sys_updated_on>
+            <sys_updated_on>2026-02-25 11:38:38</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
